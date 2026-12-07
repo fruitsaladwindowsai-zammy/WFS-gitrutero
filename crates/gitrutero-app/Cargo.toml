@@ -1,0 +1,10 @@
+[package]
+name = "gitrutero-app"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+clap.workspace = true
+gitrutero-core = { path = "../gitrutero-core" }
+gitrutero-git = { path = "../gitrutero-git" }
+gitrutero-ui = { path = "../gitrutero-ui" }

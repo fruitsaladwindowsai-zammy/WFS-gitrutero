@@ -1,0 +1,14 @@
+[package]
+name = "gitrutero-ui"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+chrono.workspace = true
+gitrutero-core = { path = "../gitrutero-core" }
+gitrutero-diff = { path = "../gitrutero-diff" }
+gitrutero-git = { path = "../gitrutero-git" }
+gitrutero-github = { path = "../gitrutero-github" }
+gitrutero-sync = { path = "../gitrutero-sync" }
+iced.workspace = true
+tokio.workspace = true

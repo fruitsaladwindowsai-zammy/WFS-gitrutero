@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="6" height="6" fill="#161B22"/>
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#30363D" stroke-opacity="0.35" stroke-width="1.5"/>
+    </pattern>
+    <style>
+      .mono { font-family: ui-monospace, 'Cascadia Mono', 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 12px; }
+      .num { font-family: ui-monospace, 'Cascadia Mono', 'SF Mono', Consolas, monospace; font-size: 11px; fill: #6E7681; }
+      .bold { font-weight: 600; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="450" fill="#0D1117"/>
+  <rect x="30" y="26" width="740" height="384" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+
+  <!-- Header -->
+  <g transform="translate(52, 40)">
+    <path d="M0 0 h8 l6 6 v10 h-14 z" fill="none" stroke="#8B949E" stroke-width="1.2"/>
+    <path d="M8 0 v6 h6" fill="none" stroke="#8B949E" stroke-width="1.2"/>
+  </g>
+  <text x="76" y="52" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" fill="#E6EDF3" font-weight="500">crates/gitrutero-diff/src/spans.rs</text>
+
+  <rect x="671" y="38" width="44" height="20" rx="10" fill="#2EA043" fill-opacity="0.1" stroke="#2EA043" stroke-opacity="0.4"/>
+  <text x="693" y="52" text-anchor="middle" class="mono" fill="#3FB950" font-weight="bold">+12</text>
+
+  <rect x="723" y="38" width="36" height="20" rx="10" fill="#F85149" fill-opacity="0.1" stroke="#F85149" stroke-opacity="0.4"/>
+  <text x="741" y="52" text-anchor="middle" class="mono" fill="#F85149" font-weight="bold">−4</text>
+
+  <line x1="30" y1="70" x2="770" y2="70" stroke="#30363D" stroke-width="1"/>
+  <line x1="400" y1="70" x2="400" y2="410" stroke="#30363D" stroke-width="1"/>
+
+  <!-- Hunk header -->
+  <rect x="31" y="71" width="738" height="28" fill="#2F81F7" fill-opacity="0.1"/>
+  <text x="76" y="89" class="mono" fill="#4493F8">@@ -12,7 +12,9 @@ fn spans</text>
+
+  <!-- Side-by-side Diff Content -->
+  <!-- Line 12 (Context) -->
+  <text x="56" y="120" text-anchor="end" class="num">12</text>
+  <text x="425" y="120" text-anchor="end" class="num">12</text>
+  <text x="76" y="120" class="mono" fill="#8B949E">use crate::hunk::Hunk;</text>
+  <text x="445" y="120" class="mono" fill="#8B949E">use crate::hunk::Hunk;</text>
+
+  <!-- Line 13 (Removed / Added) -->
+  <rect x="31" y="132" width="368" height="34" fill="#F85149" fill-opacity="0.15"/>
+  <rect x="401" y="132" width="368" height="34" fill="#2EA043" fill-opacity="0.15"/>
+  <text x="56" y="154" text-anchor="end" class="num">13</text>
+  <text x="425" y="154" text-anchor="end" class="num">13</text>
+  <text x="62" y="154" class="mono" fill="#F85149">−</text>
+  <text x="431" y="154" class="mono" fill="#2EA043">+</text>
+
+  <g class="mono" transform="translate(76, 154)">
+    <!-- Removed: fn spans(a: &str, b: &str) -> Vec<Span> { -->
+    <text fill="#FF7B72">fn</text>
+    <text x="22" fill="#D2A8FF">spans</text>
+    <text x="58" fill="#E6EDF3">(</text>
+    <text x="65" fill="#E6EDF3">a:</text>
+    <rect x="85" y="-11" width="28" height="15" rx="3" fill="#F85149" fill-opacity="0.4" opacity="0">
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.1;0.2;1" dur="4s" begin="0s" repeatCount="indefinite"/>
+    </rect>
+    <text x="87" fill="#79C0FF">&amp;str</text>
+    <text x="115" fill="#E6EDF3">,</text>
+    <text x="123" fill="#E6EDF3">b:</text>
+    <rect x="143" y="-11" width="28" height="15" rx="3" fill="#F85149" fill-opacity="0.4" opacity="0">
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.1;0.2;1" dur="4s" begin="0.4s" repeatCount="indefinite"/>
+    </rect>
+    <text x="145" fill="#79C0FF">&amp;str</text>
+    <text x="173" fill="#E6EDF3">)</text>
+    <text x="185" fill="#E6EDF3">-&gt;</text>
+    <rect x="208" y="-11" width="60" height="15" rx="3" fill="#F85149" fill-opacity="0.4" opacity="0">
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.1;0.2;1" dur="4s" begin="0.8s" repeatCount="indefinite"/>
+    </rect>
+    <text x="210" fill="#7EE787">Vec&lt;Span&gt;</text>
+    <text x="275" fill="#E6EDF3">{</text>
+  </g>
+
+  <g class="mono" transform="translate(445, 154)">
+    <!-- Added: fn spans(a: &[Line], b: &[Line]) -> Diff { -->
+    <text fill="#FF7B72">fn</text>
+    <text x="22" fill="#D2A8FF">spans</text>
+    <text x="58" fill="#E6EDF3">(</text>
+    <text x="65" fill="#E6EDF3">a:</text>
+    <rect x="85" y="-11" width="48" height="15" rx="3" fill="#2EA043" fill-opacity="0.4" opacity="0">
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.1;0.2;1" dur="4s" begin="1.2s" repeatCount="indefinite"/>
+    </rect>
+    <text x="87" fill="#7EE787">&amp;[Line]</text>
+    <text x="135" fill="#E6EDF3">,</text>
+    <text x="143" fill="#E6EDF3">b:</text>
+    <rect x="163" y="-11" width="48" height="15" rx="3" fill="#2EA043" fill-opacity="0.4" opacity="0">
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.1;0.2;1" dur="4s" begin="1.6s" repeatCount="indefinite"/>
+    </rect>
+    <text x="165" fill="#7EE787">&amp;[Line]</text>
+    <text x="213" fill="#E6EDF3">)</text>
+    <text x="225" fill="#E6EDF3">-&gt;</text>
+    <rect x="248" y="-11" width="30" height="15" rx="3" fill="#2EA043" fill-opacity="0.4" opacity="0">
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.1;0.2;1" dur="4s" begin="2.0s" repeatCount="indefinite"/>
+    </rect>
+    <text x="250" fill="#7EE787">Diff</text>
+    <text x="285" fill="#E6EDF3">{</text>
+  </g>
+
+  <!-- Line 14 (Removed / Added) -->
+  <rect x="31" y="166" width="368" height="34" fill="#F85149" fill-opacity="0.15"/>
+  <rect x="401" y="166" width="368" height="34" fill="#2EA043" fill-opacity="0.15"/>
+  <text x="56" y="188" text-anchor="end" class="num">14</text>
+  <text x="425" y="188" text-anchor="end" class="num">14</text>
+  <text x="62" y="188" class="mono" fill="#F85149">−</text>
+  <text x="431" y="188" class="mono" fill="#2EA043">+</text>
+
+  <g class="mono" transform="translate(104, 188)">
+    <text fill="#FF7B72">let</text>
+    <rect x="23" y="-11" width="28" height="15" rx="3" fill="#F85149" fill-opacity="0.4" opacity="0">
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.1;0.2;1" dur="4s" begin="2.4s" repeatCount="indefinite"/>
+    </rect>
+    <text x="25" fill="#E6EDF3">raw</text>
+    <text x="50" fill="#E6EDF3">=</text>
+    <rect x="63" y="-11" width="60" height="15" rx="3" fill="#F85149" fill-opacity="0.4" opacity="0">
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.1;0.2;1" dur="4s" begin="2.8s" repeatCount="indefinite"/>
+    </rect>
+    <text x="65" fill="#D2A8FF">line_diff</text>
+    <text x="125" fill="#E6EDF3">(a, b);</text>
+  </g>
+
+  <g class="mono" transform="translate(473, 188)">
+    <text fill="#FF7B72">let</text>
+    <rect x="23" y="-11" width="40" height="15" rx="3" fill="#2EA043" fill-opacity="0.4" opacity="0">
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.1;0.2;1" dur="4s" begin="3.2s" repeatCount="indefinite"/>
+    </rect>
+    <text x="25" fill="#E6EDF3">words</text>
+    <text x="68" fill="#E6EDF3">=</text>
+    <rect x="81" y="-11" width="60" height="15" rx="3" fill="#2EA043" fill-opacity="0.4" opacity="0">
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.1;0.2;1" dur="4s" begin="3.6s" repeatCount="indefinite"/>
+    </rect>
+    <text x="83" fill="#D2A8FF">word_diff</text>
+    <text x="143" fill="#E6EDF3">(a, b);</text>
+  </g>
+
+  <!-- Line 15+ (Hatched area) -->
+  <rect x="31" y="200" width="368" height="68" fill="url(#hatch)"/>
+  <rect x="401" y="200" width="368" height="102" fill="#2EA043" fill-opacity="0.15"/>
+
+  <text x="425" y="222" text-anchor="end" class="num">15</text>
+  <text x="431" y="222" class="mono" fill="#2EA043">+</text>
+  <text x="473" y="222" class="mono" fill="#FF7B72">let</text>
+  <text x="500" y="222" class="mono" fill="#E6EDF3">hunks = Hunk::split(&amp;words, ctx);</text>
+
+  <text x="425" y="256" text-anchor="end" class="num">16</text>
+  <text x="431" y="256" class="mono" fill="#2EA043">+</text>
+  <text x="473" y="256" class="mono" fill="#79C0FF">hunks</text>
+  <text x="509" y="256" class="mono" fill="#E6EDF3">.align_sides();</text>
+
+  <text x="425" y="290" text-anchor="end" class="num">17</text>
+  <text x="431" y="290" class="mono" fill="#2EA043">+</text>
+  <text x="473" y="290" class="mono" fill="#7EE787">Diff</text>
+  <text x="502" y="290" class="mono" fill="#E6EDF3">{ hunks, stats }</text>
+  <rect x="605" y="278" width="6" height="16" rx="1" fill="#E6EDF3">
+    <animate attributeName="opacity" values="1;0" dur="1s" calcMode="discrete" repeatCount="indefinite"/>
+  </rect>
+
+  <text x="425" y="324" text-anchor="end" class="num">18</text>
+  <text x="431" y="324" class="mono" fill="#2EA043">+</text>
+  <text x="445" y="324" class="mono" fill="#E6EDF3">}</text>
+
+  <!-- Context Footer -->
+  <text x="56" y="392" text-anchor="end" class="num">18</text>
+  <text x="425" y="392" text-anchor="end" class="num">20</text>
+  <text x="76" y="392" class="mono" fill="#8B949E">impl Diff {</text>
+  <text x="445" y="392" class="mono" fill="#8B949E">impl Diff {</text>
+
+  <text x="20" y="435" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" fill="#8B949E">Diff · side-by-side</text>
+</svg>

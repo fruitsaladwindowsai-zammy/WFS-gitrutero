@@ -1,0 +1,18 @@
+[package]
+name = "gitrutero-git"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+chrono.workspace = true
+dirs.workspace = true
+gitrutero-core = { path = "../gitrutero-core" }
+gitrutero-diff = { path = "../gitrutero-diff" }
+serde.workspace = true
+serde_json.workspace = true
+tokio.workspace = true
+reqwest.workspace = true
+zip = "0.6"
+flate2 = "1.0"
+tar = "0.4"
+futures-util = "0.3"

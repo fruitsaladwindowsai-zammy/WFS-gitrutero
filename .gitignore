@@ -1,0 +1,38 @@
+# Build artifacts
+/target/
+**/target/
+Cargo.lock
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# AI / Claude / Agent artifacts
+.claude/
+.claude-*
+CLAUDE.md
+*.claude.json
+.claude-history/
+
+# Local credentials / secrets
+*.env
+.env.local
+.env.*.local
+**/secrets/
+**/credentials/
+
+# Logs
+*.log
+logs/
+
+# Coverage
+coverage/
+*.profraw
+*.profdata

@@ -1,0 +1,13 @@
+[package]
+name = "gitrutero-sync"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+chrono.workspace = true
+gitrutero-core = { path = "../gitrutero-core" }
+gitrutero-git = { path = "../gitrutero-git" }
+gitrutero-github = { path = "../gitrutero-github" }
+serde.workspace = true
+serde_json.workspace = true
+tokio.workspace = true

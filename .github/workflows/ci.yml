@@ -1,0 +1,101 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  check:
+    name: Cargo Check
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          toolchain: stable
+          target: x86_64-pc-windows-gnu
+      - uses: Swatinem/rust-cache@v2
+      - name: Check
+        run: cargo check --workspace --tests
+
+  test:
+    name: Test Suite
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          toolchain: stable
+          target: x86_64-pc-windows-gnu
+      - uses: Swatinem/rust-cache@v2
+      - name: Install MinGW
+        run: |
+          choco install msys2 --no-progress
+          C:\tools\msys64\usr\bin\bash -lc "pacman -S --noconfirm mingw-w64-x86_64-toolchain"
+        shell: cmd
+      - name: Test
+        run: |
+          $env:PATH = "C:\tools\msys64\mingw64\bin;$env:USERPROFILE\.rustup\toolchains\stable-x86_64-pc-windows-gnu\bin;$env:PATH"
+          cargo test --workspace
+        shell: powershell
+
+  build:
+    name: Build Binary
+    runs-on: windows-latest
+    needs: [check, test]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          toolchain: stable
+          target: x86_64-pc-windows-gnu
+      - uses: Swatinem/rust-cache@v2
+      - name: Install MinGW
+        run: |
+          choco install msys2 --no-progress
+          C:\tools\msys64\usr\bin\bash -lc "pacman -S --noconfirm mingw-w64-x86_64-toolchain"
+        shell: cmd
+      - name: Build
+        run: |
+          $env:PATH = "C:\tools\msys64\mingw64\bin;$env:USERPROFILE\.rustup\toolchains\stable-x86_64-pc-windows-gnu\bin;$env:PATH"
+          cargo build --release -p gitrutero-app
+        shell: powershell
+      - name: Upload Binary
+        uses: actions/upload-artifact@v4
+        with:
+          name: gitrutero-app-windows
+          path: target/release/gitrutero-app.exe
+          retention-days: 7
+
+  clippy:
+    name: Clippy
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          toolchain: stable
+          components: clippy
+          target: x86_64-pc-windows-gnu
+      - uses: Swatinem/rust-cache@v2
+      - name: Clippy
+        run: cargo clippy --workspace -- -D warnings
+
+  fmt:
+    name: Format Check
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          toolchain: stable
+          components: rustfmt
+          target: x86_64-pc-windows-gnu
+      - uses: Swatinem/rust-cache@v2
+      - name: Format Check
+        run: cargo fmt --check --workspace
