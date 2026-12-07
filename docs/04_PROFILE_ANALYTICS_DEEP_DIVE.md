@@ -1,5 +1,7 @@
 # 04 — Detailed Profile Analytics & Persistent (>14-Day) Telemetry
 
+> [← README](../README.md) · [Architecture](../ARCHITECTURE.md) · [Configuration](../CONFIGURATION.md) · [Contributing](../CONTRIBUTING.md)
+
 GitHub purges repository Traffic (`views` and `clones`) after **14 rolling days**, and splits user productivity across dozens of web pages. GitRutero's **Profile Analytics** (featured on **Home / Daily Pulse** plus a dedicated **`Profile Analytics`** drilldown tab in `Flow`/`Pro`) gives developers a complete, permanent, interactive command center of their engineering output and repository impact.
 
 ---

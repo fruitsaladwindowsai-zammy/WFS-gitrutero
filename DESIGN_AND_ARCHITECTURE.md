@@ -1,5 +1,7 @@
 # GitRutero — Complete Research, Product Specification & Modern Rust UI/UX Design
 
+> [README](README.md) · [Architecture Internals](ARCHITECTURE.md) · [Configuration & Schema](CONFIGURATION.md) · [UI Layouts](UI_LAYOUTS_AND_PAGES.md) · [Contributing](CONTRIBUTING.md)
+
 > **Project Vision:** A cross-platform (Windows, macOS, Linux), 100% Rust-native desktop replacement for GitHub Desktop that combines **GitHub Desktop's approachability** with **every standout capability of modern Git & GitHub tools**—wrapped in a GPU-accelerated, smoothly animated, deeply interactive interface where Git concepts are visual, reversible, and effortless to understand.
 
 > **STATUS — Core product DELIVERED (v0.1.0).** The 7-crate workspace builds with 0 errors / 0 warnings, the full test suite passes, and Phases 0–5 of the roadmap (§13) are shipped. Two framework substitutions were made versus the original research: **iced 0.13 + wgpu** instead of GPUI, and **async `git` CLI subprocesses** instead of gix/git2/rusqlite — both to keep the build pure-Rust with zero C-compiler dependencies (§4). This document is the original product specification; sections marked **DELIVERED** reflect what shipped, and aspirational sections remain as the Phase 6 backlog.

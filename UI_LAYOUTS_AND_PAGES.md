@@ -1,7 +1,9 @@
 # GitRutero — Real-World UI Layout & Page-by-Page Visual Specification
 
-> This document specifies **every screen, layout grid, component, interactive state, and real-world data layout** of GitRutero across desktop viewports (minimum `1120×720`, optimal `1440×900+`, adaptive compact collapse `< 960px`).
-> Companion interactive prototype: see the standalone UI showcase artifact generated alongside this spec.
+> [README](README.md) · [Architecture Internals](ARCHITECTURE.md) · [Configuration & Schema](CONFIGURATION.md) · [Product Spec](DESIGN_AND_ARCHITECTURE.md) · [Contributing](CONTRIBUTING.md)
+
+> This document specifies **every screen, layout grid, component, interactive state, and real-world data layout** of GitRutero across desktop viewports (minimum `1120×720`, optimal `1440×900+`, adaptive compact collapse `< 960px`). Note: references to `GPUI` below reflect the original design draft; the shipped UI uses **`iced 0.13.1` (`wgpu` + `tiny-skia`)**.
+> Companion mockups: see [`ui-mockups/*.jpg`](ui-mockups/).
 
 ---
 

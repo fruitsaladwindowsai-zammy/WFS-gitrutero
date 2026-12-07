@@ -1,5 +1,7 @@
 # 01 — Competitor Parity Matrix (All Competing Git, GitHub & Multi-Forge Tools)
 
+> [← README](../README.md) · [Architecture](../ARCHITECTURE.md) · [Configuration](../CONFIGURATION.md) · [Contributing](../CONTRIBUTING.md)
+
 Claude Code MUST ensure **every signature capability** across all competing tools listed below is implemented cleanly in GitRutero, surfaced under the appropriate complexity mode (`Easy/Simple`, `Flow`, `Pro`).
 
 ---

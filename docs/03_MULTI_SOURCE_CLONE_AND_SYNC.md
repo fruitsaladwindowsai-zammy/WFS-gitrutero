@@ -1,5 +1,7 @@
 # 03 — Profile Sync Health Check & Universal Repository Downloader
 
+> [← README](../README.md) · [Architecture](../ARCHITECTURE.md) · [Configuration](../CONFIGURATION.md) · [Contributing](../CONTRIBUTING.md)
+
 This specification covers two core user requirements:
 1. **"Need to sync check the profile"** — Deep verification of authenticated user profiles, tokens, scopes, SSH keys, commit signing, credential helpers, and org bindings.
 2. **"Need to download repositories from any source"** — Universal cloning/downloading from GitHub, GitHub Enterprise, GitLab, Bitbucket, Gitea/Forgejo/Codeberg, Azure DevOps, generic Git SSH/HTTPS/`file://` URLs, archive URLs (`.zip` / `.tar.gz`), and batch org/profile mirroring.

@@ -1,8 +1,10 @@
 # 02 — Expanded Complexity Modes (`Easy / Simple`, `Flow`, `Pro`)
 
-GitRutero uses **progressive disclosure** via a 1-click mode selector (`Easy` | `Flow` | `Pro`) in the top omnibar (`ComplexityMode::Simple`, `ComplexityMode::Flow`, `ComplexityMode::Pro`). Switching modes **never destroys or migrates data**—it simply adapts visible navigation items, toolbars, and power controls.
+> [← README](../README.md) · [Architecture](../ARCHITECTURE.md) · [Configuration](../CONFIGURATION.md) · [Contributing](../CONTRIBUTING.md)
 
-> **UI Labeling Note:** Rename `"Simple"` to **`Easy`** in the top bar pill (`Easy | Flow | Pro`) while keeping `ComplexityMode::Simple` serialized cleanly for backwards compatibility with existing `store.json`.
+GitRutero uses **progressive disclosure** via a 1-click mode selector (`Easy` | `Flow` | `Pro`) in the top omnibar (`ComplexityMode::Easy`, `ComplexityMode::Flow`, `ComplexityMode::Pro`). Switching modes **never destroys or migrates data**—it simply adapts visible navigation items, toolbars, and power controls.
+
+> **Implementation Note:** In `crates/gitrutero-core/src/models.rs`, the simple preset variant is named `ComplexityMode::Easy` (replacing earlier `"Simple"` naming while representing the zero-jargon Easy mode in `Easy | Flow | Pro`).
 
 ---
 

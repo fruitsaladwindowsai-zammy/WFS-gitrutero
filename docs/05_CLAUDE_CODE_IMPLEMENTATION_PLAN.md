@@ -1,5 +1,7 @@
 # 05 — Claude Code Implementation Plan & Verification Playbook
 
+> [← README](../README.md) · [Architecture](../ARCHITECTURE.md) · [Configuration](../CONFIGURATION.md) · [Contributing](../CONTRIBUTING.md)
+
 Execute these milestones sequentially. After each milestone, run the verification commands in `CLAUDE.md` and keep `0` compiler warnings and `100%` passing tests.
 
 ---
@@ -36,7 +38,7 @@ Implement and unit-test:
 - Add `discover_public_org_or_user_repos(host, owner)` (GitHub `/users/{u}/repos` & `/orgs/{o}/repos`, plus GitLab `/api/v4/groups/{g}/projects` & Gitea `/api/v1/users/{u}/repos`) for **Batch / Org Mirror Download**.
 
 ### 2.2 Profile Sync Health Check (`gitrutero-github` + `gitrutero-git`)
-- Implement `ProfileHealthReport` checking all 8 items in [docs/03_MULTI_SOURCE_CLONE_AND_SYNC.md](docs/03_MULTI_SOURCE_CLONE_AND_SYNC.md):
+- Implement `ProfileHealthReport` checking all 8 items in [03_MULTI_SOURCE_CLONE_AND_SYNC.md](03_MULTI_SOURCE_CLONE_AND_SYNC.md):
   1. `token_valid` + follower/repo counts
   2. `scopes_check` (`repo`, `read:org`, `workflow`, `notifications`, `admin:public_key`, `admin:ssh_signing_key`)
   3. `rate_limit` (`X-RateLimit-Remaining`, `Limit`, `Reset`)
@@ -71,7 +73,7 @@ Implement and unit-test:
 
 ## Milestone 4 — Mode-Aware UI, Smooth Animations & Zero-Clutter Polish (`gitrutero-ui`)
 
-1. **Rename `Simple` -> `Easy` in Top Bar** (`Easy | Flow | Pro`) and enforce exact mode gating from [docs/02_MODES_SIMPLE_FLOW_PRO.md](docs/02_MODES_SIMPLE_FLOW_PRO.md).
+1. **Rename `Simple` -> `Easy` in Top Bar** (`Easy | Flow | Pro`) and enforce exact mode gating from [02_MODES_SIMPLE_FLOW_PRO.md](02_MODES_SIMPLE_FLOW_PRO.md).
 2. **Home / Daily Pulse + Profile Analytics Tab:**
    - Add Profile Health badge, Streak pill, Language bar, Time-of-Day coding chart, Top Referrers & Popular Paths, Release download stats, Anomaly spike badges, and `[Export CSV / JSON]`.
 3. **Changes & Virtual Lanes (`Pro` Parity):**

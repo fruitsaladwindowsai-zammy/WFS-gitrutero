@@ -41,7 +41,7 @@ if %errorlevel% neq 0 (
     echo.
     echo No remote 'origin' found.
     echo Please create a repository at https://github.com/new first.
-    echo Then run: git remote add origin https://github.com/YOUR_USERNAME/gitrutero.git
+    echo Then run: git remote add origin https://github.com/fruitsaladwindowsai-zammy/WFS-gitrutero.git
     pause
     exit /b 1
 )

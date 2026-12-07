@@ -1,5 +1,7 @@
 # 06 — Features & Usage: Deep Reference Manual
 
+> [← README](../README.md) · [Architecture](../ARCHITECTURE.md) · [Configuration](../CONFIGURATION.md) · [Contributing](../CONTRIBUTING.md)
+
 > **Scope:** Every user-facing feature in GitRutero, derived from the `Message` enum (`crates/gitrutero-ui/src/app.rs:49-246`), sidebar navigation (`app.rs:2746-2790`), footer key hints (`app.rs:5340-5421`), and specification docs (`docs/01..05`). If a feature isn't implemented in code yet, it is **not** documented here.
 
 ---
